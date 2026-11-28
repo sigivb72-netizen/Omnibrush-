@@ -1,6 +1,30 @@
 {
-  "updated": "2026-11-28T07:47:37Z",
+  "updated": "2026-11-28T20:01:22Z",
   "items": [
+    {
+      "id": "554a8c41af331e75",
+      "title": "[인터뷰] E7WC 2026 우승자 '키스' \"다른 사람과 두뇌 싸움하는 것이 에픽세븐의 매력\"",
+      "url": "https://www.inven.co.kr/webzine/news/?news=323960",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-11-28T08:20:53Z",
+      "gameIds": [
+        "epic-seven"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "fb47688663735ad3",
+      "title": "[종합] 에픽세븐 최강자를 가리는 E7WC 2026, 전승으로 결승 오른 '키스' 우승",
+      "url": "https://www.inven.co.kr/webzine/news/?news=323959",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-11-28T07:56:57Z",
+      "gameIds": [
+        "epic-seven"
+      ],
+      "kind": ""
+    },
     {
       "id": "dce5d50bd3771ee6",
       "title": "[풍경기] 잠실 롯데시네마를 물들인 계승자들의 축제, '에픽세븐 월드 챔피언십 2026'",
