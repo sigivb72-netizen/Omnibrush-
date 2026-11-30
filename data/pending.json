@@ -565,6 +565,30 @@
       "firstSeen": "2026-11-27",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-3ef1544460535b0d",
+      "type": "news",
+      "detected": "release-date",
+      "gameId": "",
+      "title": "自分の言葉で物語を動かすAI対話型ノベルゲーム「カタリス」，配信開始。お気に入りのキャラクターと別の物語を冒険することも",
+      "url": "https://www.4gamer.net/games/044/G104423/20261130018/",
+      "source": "4Gamer (Smartphone)",
+      "firstSeen": "2026-11-30",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-57a1e4ffc493174d",
+      "type": "news",
+      "detected": "release-date",
+      "gameId": "",
+      "title": "YHDATABASE, 방치형 RPG '방치된 마왕성을 부탁해' 오늘(30일) 정식 출시",
+      "url": "https://bbs.ruliweb.com/news/read/232592",
+      "source": "Ruliweb News",
+      "firstSeen": "2026-11-30",
+      "approved": false,
+      "game": {}
     }
   ]
 }
