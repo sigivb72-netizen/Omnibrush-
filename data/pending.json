@@ -589,6 +589,102 @@
       "firstSeen": "2026-11-30",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-51084a76813f3b78",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "ReStory, the cosy Tokyo-set electronics repair sim, opens pre-registration on iOS ahead of launch",
+      "url": "https://www.pocketgamer.com/restory-chill-repair-shop/pre-reg-open-on-ios/",
+      "source": "Pocket Gamer",
+      "firstSeen": "2026-12-01",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-7269b2c0c0ef6d68",
+      "type": "news",
+      "detected": "release-date",
+      "gameId": "",
+      "title": "「Core Keeper」，「デイヴ・ザ・ダイバー」とのコラボコンテンツを配信開始。地下世界に現れた“ブルーホール”をモモ＆デイヴとともに冒険しよう",
+      "url": "https://www.4gamer.net/games/621/G062117/20261130032/",
+      "source": "4Gamer (Smartphone)",
+      "firstSeen": "2026-12-01",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-cbd9a58c091c18b7",
+      "type": "news",
+      "detected": "release-date",
+      "gameId": "",
+      "title": "쿠카게임즈 ‘삼국지 전기판’, 12월 1일 아시아 8개 지역 정식 출시… 총상금 6,000만 원 대회 개최",
+      "url": "https://bbs.ruliweb.com/news/read/232636",
+      "source": "Ruliweb News",
+      "firstSeen": "2026-12-01",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-5e762ba73733a1d2",
+      "type": "news",
+      "detected": "release-date",
+      "gameId": "",
+      "title": "플롯트릭(Plotrick), 삼국지 불렛헤븐 로그라이트 '난세무쌍: 서바이버즈' 2027년 2월 3일 정식 출시",
+      "url": "https://bbs.ruliweb.com/news/read/232633",
+      "source": "Ruliweb News",
+      "firstSeen": "2026-12-01",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "store-petit-planet-googlePlay-global-available-",
+      "type": "store",
+      "detected": "available",
+      "gameId": "petit-planet",
+      "title": "Petit Planet (global): Store page looks live; check whether the game has released in this region",
+      "url": "https://play.google.com/store/apps/details?id=com.HoYoverse.Planet&hl=en&gl=US",
+      "source": "googlePlay",
+      "firstSeen": "2026-12-01",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "store-petit-planet-googlePlay-jp-available-",
+      "type": "store",
+      "detected": "available",
+      "gameId": "petit-planet",
+      "title": "Petit Planet (jp): Store page looks live; check whether the game has released in this region",
+      "url": "https://play.google.com/store/apps/details?id=com.HoYoverse.Planet&hl=en&gl=JP",
+      "source": "googlePlay",
+      "firstSeen": "2026-12-01",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "store-petit-planet-googlePlay-kr-available-",
+      "type": "store",
+      "detected": "available",
+      "gameId": "petit-planet",
+      "title": "Petit Planet (kr): Store page looks live; check whether the game has released in this region",
+      "url": "https://play.google.com/store/apps/details?id=com.HoYoverse.Planet&hl=en&gl=KR",
+      "source": "googlePlay",
+      "firstSeen": "2026-12-01",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "store-petit-planet-googlePlay-tw_sea-available-",
+      "type": "store",
+      "detected": "available",
+      "gameId": "petit-planet",
+      "title": "Petit Planet (tw_sea): Store page looks live; check whether the game has released in this region",
+      "url": "https://play.google.com/store/apps/details?id=com.HoYoverse.Planet&hl=en&gl=TW",
+      "source": "googlePlay",
+      "firstSeen": "2026-12-01",
+      "approved": false,
+      "game": {}
     }
   ]
 }
