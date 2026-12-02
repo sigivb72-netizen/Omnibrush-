@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-01T02:02:14Z",
+  "updated": "2026-12-02T02:27:32Z",
   "items": [
+    {
+      "id": "e0da93df64a4d347",
+      "title": "Petit Planet, the upcoming cosy life sim from MiHoYo, is now available for pre-download",
+      "url": "https://www.pocketgamer.com/petit-planet/pre-download-now-availabe/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-01T13:00:00Z",
+      "gameIds": [
+        "petit-planet"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "e6cfdeae59d30675",
+      "title": "「アッシュエコーズ」，2027年1月13日をもってサービス終了",
+      "url": "https://www.4gamer.net/games/706/G070683/20261201043/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-01T10:09:40Z",
+      "gameIds": [],
+      "kind": "end-of-service"
+    },
+    {
+      "id": "7a8a5e8757a3be7f",
+      "title": "「シノビNEXUS -閃乱カグラ-」，正式サービスを開始。全15人のシノビが水着で登場するリリース記念ガチャなどを開催中",
+      "url": "https://www.4gamer.net/games/029/G102957/20261201040/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-01T09:04:04Z",
+      "gameIds": [],
+      "kind": ""
+    },
+    {
+      "id": "726cbf7f76a1dc08",
+      "title": "《藥師少女的獨語》首款官方手遊《藥師少女的獨語 貓貓的合成茶樓》將於2027年上市！12月9日開放事前登錄",
+      "url": "https://news.qoo-app.com/post/450799/maomaji",
+      "source": "QooApp News",
+      "lang": "zh",
+      "published": "2026-12-01T04:21:00Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
+    {
+      "id": "615f62932631a241",
+      "title": "HoYoverse初のスローライフゲーム「プチプラネット」，事前ダウンロードを開始。正式リリースは12月4日",
+      "url": "https://www.4gamer.net/games/948/G094822/20261201011/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-01T03:40:27Z",
+      "gameIds": [
+        "petit-planet"
+      ],
+      "kind": ""
+    },
     {
       "id": "cbd9a58c091c18b7",
       "title": "쿠카게임즈 ‘삼국지 전기판’, 12월 1일 아시아 8개 지역 정식 출시… 총상금 6,000만 원 대회 개최",

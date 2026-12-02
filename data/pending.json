@@ -685,6 +685,30 @@
       "firstSeen": "2026-12-01",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-726cbf7f76a1dc08",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "《藥師少女的獨語》首款官方手遊《藥師少女的獨語 貓貓的合成茶樓》將於2027年上市！12月9日開放事前登錄",
+      "url": "https://news.qoo-app.com/post/450799/maomaji",
+      "source": "QooApp News",
+      "firstSeen": "2026-12-02",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-e6cfdeae59d30675",
+      "type": "news",
+      "detected": "end-of-service",
+      "gameId": "",
+      "title": "「アッシュエコーズ」，2027年1月13日をもってサービス終了",
+      "url": "https://www.4gamer.net/games/706/G070683/20261201043/",
+      "source": "4Gamer (Smartphone)",
+      "firstSeen": "2026-12-02",
+      "approved": false,
+      "game": {}
     }
   ]
 }
