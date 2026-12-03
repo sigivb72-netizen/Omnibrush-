@@ -1,6 +1,126 @@
 {
-  "updated": "2026-12-02T02:27:32Z",
+  "updated": "2026-12-03T07:18:20Z",
   "items": [
+    {
+      "id": "1b5107fdc7eb8d7c",
+      "title": "플라이웨이게임즈, 왈츠앤잼 글로벌 정식 출시",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324165",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-03T06:34:31Z",
+      "gameIds": [],
+      "kind": "release-date"
+    },
+    {
+      "id": "3c4187b468edcda4",
+      "title": "㈜크래프톤의 ‘플라이웨이게임즈’, 액션 어드벤처 플랫포머 ‘왈츠앤잼’ 오늘(3일) 글로벌 정식 출시",
+      "url": "https://bbs.ruliweb.com/news/read/232826",
+      "source": "Ruliweb News",
+      "lang": "ko",
+      "published": "2026-12-03T06:16:43Z",
+      "gameIds": [],
+      "kind": "release-date"
+    },
+    {
+      "id": "ec9c30279dd05dbd",
+      "title": "ターンの巻き戻しや時間停止を駆使して戦うRPG「MIRESI：視えない未来」，第1回クローズドβテストの参加者募集を開始",
+      "url": "https://www.4gamer.net/games/939/G093947/20261203012/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-03T05:00:00Z",
+      "gameIds": [],
+      "kind": "beta"
+    },
+    {
+      "id": "41775f684a9ab6d3",
+      "title": "「信長の野望 20XX」，2027年1月29日17：00をもってサービス終了。前身の「信長の野望201X」から約11年8か月の歴史に幕",
+      "url": "https://www.4gamer.net/games/271/G027130/20261203017/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-03T04:17:33Z",
+      "gameIds": [],
+      "kind": "end-of-service"
+    },
+    {
+      "id": "b3ddfe8fe53852cf",
+      "title": "「勝利の女神：NIKKE」，新SSRニケ「ブレッディ：サンタシュトーレン」「キリ：ブラインドルドルフ」が登場。クリスマスイベントも開催",
+      "url": "https://www.4gamer.net/games/456/G045622/20261203008/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-03T03:00:00Z",
+      "gameIds": [
+        "goddess-of-victory-nikke"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "ae08f35839bd38d3",
+      "title": "「戦術義体」の少女たちを率いて終末世界を戦い抜く「Gate of Gates」，クローズドβテストを開始。期間は12月9日まで",
+      "url": "https://www.4gamer.net/games/059/G105911/20261202044/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-03T03:00:00Z",
+      "gameIds": [],
+      "kind": "beta"
+    },
+    {
+      "id": "ada25a8ab003d8d8",
+      "title": "Path to Nowhere tier list - All characters ranked",
+      "url": "https://www.pocketgamer.com/path-to-nowhere/tier-list/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-02T07:57:00Z",
+      "gameIds": [
+        "path-to-nowhere"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "c9f708e852ac4f7f",
+      "title": "Girls Frontline 2 tier list - Version 3.0 with Welrlod",
+      "url": "https://www.pocketgamer.com/gfl2-exilium/tier-list/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-02T05:30:00Z",
+      "gameIds": [
+        "girls-frontline-2-exilium"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "6928ed56c3042abb",
+      "title": "Guardian Tales tier list of every character",
+      "url": "https://www.pocketgamer.com/guardian-tales/tier-list/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-02T05:14:00Z",
+      "gameIds": [
+        "guardian-tales"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "6683b363971ce068",
+      "title": "「原神」，Ver.7.3「彼女が愛する世界」予告番組を12月4日21：00から配信。サムネイルの中央にはアナスターシャ（CV：戸松 遥）の姿が",
+      "url": "https://www.4gamer.net/games/486/G048621/20261202017/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-02T05:08:45Z",
+      "gameIds": [
+        "genshin-impact"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "83a227a3720d826e",
+      "title": "「ラグナロク：アドベンチャーズ」，新たな正式サービス開始日が12月9日に決定。手軽に遊べる「ラグナロクオンライン」シリーズのオートバトルRPG",
+      "url": "https://www.4gamer.net/games/033/G103301/20261202008/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-02T04:32:50Z",
+      "gameIds": [],
+      "kind": ""
+    },
     {
       "id": "e0da93df64a4d347",
       "title": "Petit Planet, the upcoming cosy life sim from MiHoYo, is now available for pre-download",
@@ -1046,18 +1166,6 @@
       "kind": ""
     },
     {
-      "id": "ada25a8ab003d8d8",
-      "title": "Path to Nowhere tier list - All characters ranked",
-      "url": "https://www.pocketgamer.com/path-to-nowhere/tier-list/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-18T07:57:00Z",
-      "gameIds": [
-        "path-to-nowhere"
-      ],
-      "kind": ""
-    },
-    {
       "id": "805b1e91ee041b73",
       "title": "위메이드커넥트, 로스트 소드 일본 사전예약 시작",
       "url": "https://www.inven.co.kr/webzine/news/?news=323530",
@@ -1166,30 +1274,6 @@
       "published": "2026-11-17T10:20:56Z",
       "gameIds": [],
       "kind": "release-date"
-    },
-    {
-      "id": "c9f708e852ac4f7f",
-      "title": "Girls Frontline 2 tier list - Version 3.0 with Welrlod",
-      "url": "https://www.pocketgamer.com/gfl2-exilium/tier-list/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-17T05:30:00Z",
-      "gameIds": [
-        "girls-frontline-2-exilium"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "6928ed56c3042abb",
-      "title": "Guardian Tales tier list of every character",
-      "url": "https://www.pocketgamer.com/guardian-tales/tier-list/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-17T05:14:00Z",
-      "gameIds": [
-        "guardian-tales"
-      ],
-      "kind": ""
     },
     {
       "id": "5c6af01e6d694b1b",
@@ -1601,98 +1685,6 @@
       "published": "2026-11-10T06:00:00Z",
       "gameIds": [],
       "kind": "pre-registration"
-    },
-    {
-      "id": "62aeb799a1cb89f6",
-      "title": "「シーオブレムナンツ」，クローズドβテストを12月4日からスタート。今回はPCだけでなく，PS5やスマートフォンからでも参加可能",
-      "url": "https://www.4gamer.net/games/915/G091599/20261110001/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-09T21:09:07Z",
-      "gameIds": [],
-      "kind": "beta"
-    },
-    {
-      "id": "f8edd2d2efc5408d",
-      "title": "「プチプラネット」は優しい世界で過ごせる，気楽でロマンチックなスローライフゲーム。HoYoverseのメディアツアーで最新ビルド＆Switch2版を遊んできた［プレイレポ］",
-      "url": "https://www.4gamer.net/games/948/G094822/20261106022/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-09T01:00:00Z",
-      "gameIds": [
-        "petit-planet"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "f3f339ef38d0420b",
-      "title": "「プチプラネット」は交流が苦手でも，好きでも楽しめるスローライフゲーム。NPCとの関係性やストーリーにも注目［インタビュー］",
-      "url": "https://www.4gamer.net/games/948/G094822/20261104039/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-09T01:00:00Z",
-      "gameIds": [
-        "petit-planet"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "c8cca823918e2370",
-      "title": "「崩壊：ネクサスアニマ」はPvEメインのオートチェスや，長期運営タイトルでのシナリオ分岐を盛り込む挑戦的なタイトルに",
-      "url": "https://www.4gamer.net/games/940/G094046/20261106034/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-09T01:00:00Z",
-      "gameIds": [
-        "honkai-nexus-anima"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "5b3d8e456254cdbf",
-      "title": "韓国の「原神」公式カフェを見てきた。日本での1月20日オープンが楽しみすぎる",
-      "url": "https://www.4gamer.net/games/486/G048621/20261106023/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-09T01:00:00Z",
-      "gameIds": [
-        "genshin-impact"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "30db4c800ff34386",
-      "title": "「ヒロアカUR」のスマホ版「僕のヒーローアカデミア ULTRA RUMBLE モバイル」が発表。人気キャラのコスチュームが手に入る事前登録キャンペーンがスタート",
-      "url": "https://www.4gamer.net/games/055/G105589/20261105059/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-08T15:00:00Z",
-      "gameIds": [],
-      "kind": "pre-registration"
-    },
-    {
-      "id": "8d6a8fe0687f8bad",
-      "title": "「鳴潮」，大型アップデートVer.3.8「旧夢で朽ちゆく小百合花」を11月12日より配信。潮汐任務第四章第五幕「明日へ捧ぐ花束」が開幕し，新★5共鳴者「リリー」も登場",
-      "url": "https://www.4gamer.net/games/634/G063420/20261106056/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-06T15:00:00Z",
-      "gameIds": [
-        "wuthering-waves"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "644986f8b4d0fa25",
-      "title": "「アズールレーン」とTVアニメ「2.5次元の誘惑」のコラボイベントが11月12日のメンテナンス後に開幕。",
-      "url": "https://www.4gamer.net/games/390/G039084/20261106031/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-06T13:10:16Z",
-      "gameIds": [
-        "azur-lane"
-      ],
-      "kind": ""
     }
   ]
 }

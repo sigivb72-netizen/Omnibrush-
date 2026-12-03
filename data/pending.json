@@ -709,6 +709,66 @@
       "firstSeen": "2026-12-02",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-ec9c30279dd05dbd",
+      "type": "news",
+      "detected": "beta",
+      "gameId": "",
+      "title": "ターンの巻き戻しや時間停止を駆使して戦うRPG「MIRESI：視えない未来」，第1回クローズドβテストの参加者募集を開始",
+      "url": "https://www.4gamer.net/games/939/G093947/20261203012/",
+      "source": "4Gamer (Smartphone)",
+      "firstSeen": "2026-12-03",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-41775f684a9ab6d3",
+      "type": "news",
+      "detected": "end-of-service",
+      "gameId": "",
+      "title": "「信長の野望 20XX」，2027年1月29日17：00をもってサービス終了。前身の「信長の野望201X」から約11年8か月の歴史に幕",
+      "url": "https://www.4gamer.net/games/271/G027130/20261203017/",
+      "source": "4Gamer (Smartphone)",
+      "firstSeen": "2026-12-03",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-ae08f35839bd38d3",
+      "type": "news",
+      "detected": "beta",
+      "gameId": "",
+      "title": "「戦術義体」の少女たちを率いて終末世界を戦い抜く「Gate of Gates」，クローズドβテストを開始。期間は12月9日まで",
+      "url": "https://www.4gamer.net/games/059/G105911/20261202044/",
+      "source": "4Gamer (Smartphone)",
+      "firstSeen": "2026-12-03",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-3c4187b468edcda4",
+      "type": "news",
+      "detected": "release-date",
+      "gameId": "",
+      "title": "㈜크래프톤의 ‘플라이웨이게임즈’, 액션 어드벤처 플랫포머 ‘왈츠앤잼’ 오늘(3일) 글로벌 정식 출시",
+      "url": "https://bbs.ruliweb.com/news/read/232826",
+      "source": "Ruliweb News",
+      "firstSeen": "2026-12-03",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-1b5107fdc7eb8d7c",
+      "type": "news",
+      "detected": "release-date",
+      "gameId": "",
+      "title": "플라이웨이게임즈, 왈츠앤잼 글로벌 정식 출시",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324165",
+      "source": "Inven",
+      "firstSeen": "2026-12-03",
+      "approved": false,
+      "game": {}
     }
   ]
 }
