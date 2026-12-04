@@ -769,6 +769,78 @@
       "firstSeen": "2026-12-03",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-014cfae12b1f8809",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "Miresi: Invisible Future opens pre-registration for upcoming closed beta",
+      "url": "https://www.pocketgamer.com/miresi-invisible-future/closed-beta-applications-now-open/",
+      "source": "Pocket Gamer",
+      "firstSeen": "2026-12-04",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-8d351fbab66e55b3",
+      "type": "news",
+      "detected": "beta",
+      "gameId": "",
+      "title": "Roco Kingdom celebrates impressive stats from closed beta as Morefun marks 16 years",
+      "url": "https://www.pocketgamer.com/roco-kingdom/beta-stats-and-morefun-anniversary/",
+      "source": "Pocket Gamer",
+      "firstSeen": "2026-12-04",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-72b298f94202dc1f",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "「キングスレイド リバース」，事前登録連動イベントを開始。世界累計100万件達成で英雄31体と専用武器31種を獲得可能に【PR】",
+      "url": "https://www.4gamer.net/games/944/G094489/20261203027/",
+      "source": "4Gamer (Smartphone)",
+      "firstSeen": "2026-12-04",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-a90442a7e4bf4350",
+      "type": "news",
+      "detected": "beta",
+      "gameId": "honkai-nexus-anima",
+      "title": "“小さいものはかわいい”の真理に気付いた，「崩壊：ネクサスアニマ」ファイナルβテストでの日々［プレイレポ］",
+      "url": "https://www.4gamer.net/games/940/G094046/20261203018/",
+      "source": "4Gamer (Smartphone)",
+      "firstSeen": "2026-12-04",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-74f59c4f58276826",
+      "type": "news",
+      "detected": "release-date",
+      "gameId": "",
+      "title": "머지 퍼즐 모모쿠 머지, 스팀 정식 출시",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324236",
+      "source": "Inven",
+      "firstSeen": "2026-12-04",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-26391c16ca90a7ee",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "킹스레이드 리버스, 100만 목표 사전예약 이벤트",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324219",
+      "source": "Inven",
+      "firstSeen": "2026-12-04",
+      "approved": false,
+      "game": {}
     }
   ]
 }
