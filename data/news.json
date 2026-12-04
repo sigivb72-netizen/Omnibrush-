@@ -1,6 +1,90 @@
 {
-  "updated": "2026-12-04T07:55:37Z",
+  "updated": "2026-12-04T20:49:57Z",
   "items": [
+    {
+      "id": "66516f88499efa30",
+      "title": "「原神」Ver.7.3「彼女が愛する世界」が12月16日にリリース。テイワット終局の戦いが幕を開け，氷の女皇もプレイアブル化",
+      "url": "https://www.4gamer.net/games/486/G048621/20261204075/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-04T15:00:00Z",
+      "gameIds": [
+        "genshin-impact"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "32389033c1d2c87f",
+      "title": "[포토] AGF 2026 블루 아카이브 굿즈 총정리, 선생님이 방문해야 할 부스는?",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324242",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-04T13:18:26Z",
+      "gameIds": [
+        "blue-archive"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "0cf851011ad7dba3",
+      "title": "Genshin Impact Version version 7.3 update ‘The World She Loves’ launches December 16",
+      "url": "https://www.gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16",
+      "source": "Gematsu",
+      "lang": "en",
+      "published": "2026-12-04T13:17:52Z",
+      "gameIds": [
+        "genshin-impact"
+      ],
+      "kind": "release-date"
+    },
+    {
+      "id": "11f3a9e366aabb18",
+      "title": "Petit Planet lets you build and care for your own planet, out now on mobile",
+      "url": "https://www.pocketgamer.com/petit-planet/out-now-on-mobile/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-04T11:53:00Z",
+      "gameIds": [
+        "petit-planet"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "cea245d16675fd21",
+      "title": "「アズールレーン」，9周年の歩みをデータで振り返る公式生放送を12月11日20：30から配信。第2部ではプレイヤーの反省エピソードを紹介",
+      "url": "https://www.4gamer.net/games/390/G039084/20261204060/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-04T11:41:35Z",
+      "gameIds": [
+        "azur-lane"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "350b5f80d542849e",
+      "title": "「ウマ娘 プリティーダービー」の「ライスシャワー」がキャストドール（球体関節人形）に。ビジュアルを初公開",
+      "url": "https://www.4gamer.net/games/414/G041434/20261204048/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-04T10:38:37Z",
+      "gameIds": [
+        "umamusume-pretty-derby"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "92b552a93336d0b8",
+      "title": "Arknights Endfield tier list - plus Operator guides for every single one! (December 2026)",
+      "url": "https://www.pocketgamer.com/arknights-endfield/tier-list/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-04T10:32:00Z",
+      "gameIds": [
+        "arknights-endfield"
+      ],
+      "kind": ""
+    },
     {
       "id": "74f59c4f58276826",
       "title": "머지 퍼즐 모모쿠 머지, 스팀 정식 출시",
@@ -32,6 +116,30 @@
       "published": "2026-12-04T06:08:11Z",
       "gameIds": [
         "fate-grand-order"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "ad7a70d7c14b6747",
+      "title": "Heaven Burns Red tier list and a reroll guide",
+      "url": "https://www.pocketgamer.com/heaven-burns-red/tier-list/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-04T05:47:00Z",
+      "gameIds": [
+        "heaven-burns-red"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "f4be23bc5ef49641",
+      "title": "Honkai Star Rail tier list - Pearl added",
+      "url": "https://www.pocketgamer.com/honkai-star-rail/tier-list/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-04T05:26:00Z",
+      "gameIds": [
+        "honkai-star-rail"
       ],
       "kind": ""
     },
@@ -1574,113 +1682,6 @@
       "published": "2026-11-13T17:04:00Z",
       "gameIds": [
         "goddess-of-victory-nikke"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "70f55798bf5e0d47",
-      "title": "Umamusume: Pretty Derby to bring its hit concert series to the UK with new event in London",
-      "url": "https://www.pocketgamer.com/uma-musume-pretty-derby/london-concert-first-ever-in-europe/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-13T13:00:00Z",
-      "gameIds": [
-        "umamusume-pretty-derby"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "06aeaed0ae9da96c",
-      "title": "「アズールプロミリア」，公式配信を11月20日20：00より実施。「特別番組」と「公式生放送」の2本立て",
-      "url": "https://www.4gamer.net/games/784/G078489/20261113051/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-13T11:38:35Z",
-      "gameIds": [
-        "azur-promilia"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "40d323f9d3d0ed47",
-      "title": "Interview: Honkai Star Rail lead designer talks epic Aeons and lasting memories aboard the Astral Express",
-      "url": "https://www.pocketgamer.com/interviews/honkai-star-rail/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-13T10:00:00Z",
-      "gameIds": [
-        "honkai-star-rail"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "18add6b054af3fe6",
-      "title": "「桃源暗鬼 Crimson Inferno」，DMM GAMESとGoogle Play Gamesで事前登録の受付を開始。登録者数は30万人を突破",
-      "url": "https://www.4gamer.net/games/893/G089379/20261113016/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-13T05:26:09Z",
-      "gameIds": [],
-      "kind": "pre-registration"
-    },
-    {
-      "id": "d1cb39b52bc3419f",
-      "title": "㈜WFS ‘헤븐 번즈 레드’, 신규 스토리 이벤트 ‘Twinkle, twinkle, Crystal Ball’ 오늘(13일) 시작",
-      "url": "https://bbs.ruliweb.com/news/read/231899",
-      "source": "Ruliweb News",
-      "lang": "ko",
-      "published": "2026-11-13T02:56:31Z",
-      "gameIds": [
-        "heaven-burns-red"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "04304738bdd78168",
-      "title": "Umamusume: Pretty Derby teams up with the F1 Japanese Grand Prix 2027",
-      "url": "https://www.pocketgamer.com/uma-musume-pretty-derby/f1-japanese-grand-prix-partnership/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-12T14:41:00Z",
-      "gameIds": [
-        "umamusume-pretty-derby"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "677c97404618e3f6",
-      "title": "[정보] 메이플 겨울 쇼케이스는 12/12(토)! 블루 아카이브와의 콜라보도 진행",
-      "url": "https://www.inven.co.kr/webzine/news/?news=323317",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-11-12T09:30:41Z",
-      "gameIds": [
-        "blue-archive"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "336e81317d9da962",
-      "title": "Neverness to Everness, Wuthering Waves, Duet Night Abyss - We've Gacha Covered",
-      "url": "https://www.pocketgamer.com/weve-gacha-covered/november-12th-2026/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-12T09:09:00Z",
-      "gameIds": [
-        "neverness-to-everness",
-        "wuthering-waves"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "9527ecef234c18ab",
-      "title": "「アークナイツ」，「モンスターハンター」コラボを11月16日から開催。限定オペレーター“焔狐竜オーキッド”などが登場",
-      "url": "https://www.4gamer.net/games/442/G044288/20261112017/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-12T05:13:54Z",
-      "gameIds": [
-        "arknights"
       ],
       "kind": ""
     }
