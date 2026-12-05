@@ -841,6 +841,18 @@
       "firstSeen": "2026-12-04",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-08074e386654f947",
+      "type": "news",
+      "detected": "release-date",
+      "gameId": "petit-planet",
+      "title": "打造專屬星球！HoYoverse《星布谷地》12月4日全球公測！支援三平台互通，攜手《牧場物語》、《泰拉瑞亞》創作團隊共繪理想世界",
+      "url": "https://news.qoo-app.com/post/451193/petit-planet-global-launch",
+      "source": "QooApp News",
+      "firstSeen": "2026-12-05",
+      "approved": false,
+      "game": {}
     }
   ]
 }

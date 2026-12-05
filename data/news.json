@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-04T20:49:57Z",
+  "updated": "2026-12-05T07:44:39Z",
   "items": [
+    {
+      "id": "12e19662a99ba284",
+      "title": "「原神」日本初の常設カフェ「原神CAFE」の来店予約受付がスタート。公式サイトではグランドメニューやグッズの情報も",
+      "url": "https://www.4gamer.net/games/486/G048621/20261205003/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-05T03:00:00Z",
+      "gameIds": [
+        "genshin-impact"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "d00fbefb804fb1c8",
+      "title": "[포토] 한국 플레이어와 첫 만남, '소녀전선: 블루코버넌트' AGF 2026",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324251",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-05T01:43:49Z",
+      "gameIds": [
+        "girls-frontline"
+      ],
+      "kind": ""
+    },
     {
       "id": "66516f88499efa30",
       "title": "「原神」Ver.7.3「彼女が愛する世界」が12月16日にリリース。テイワット終局の戦いが幕を開け，氷の女皇もプレイアブル化",
@@ -60,6 +84,18 @@
         "azur-lane"
       ],
       "kind": ""
+    },
+    {
+      "id": "08074e386654f947",
+      "title": "打造專屬星球！HoYoverse《星布谷地》12月4日全球公測！支援三平台互通，攜手《牧場物語》、《泰拉瑞亞》創作團隊共繪理想世界",
+      "url": "https://news.qoo-app.com/post/451193/petit-planet-global-launch",
+      "source": "QooApp News",
+      "lang": "zh",
+      "published": "2026-12-04T10:46:00Z",
+      "gameIds": [
+        "petit-planet"
+      ],
+      "kind": "release-date"
     },
     {
       "id": "350b5f80d542849e",
@@ -340,6 +376,18 @@
       "published": "2026-12-03T03:00:00Z",
       "gameIds": [],
       "kind": "beta"
+    },
+    {
+      "id": "886396c57e16f3cf",
+      "title": "《Pokémon Trading Card Game Pocket》全新擴充包「銀海傳說」12月16日登場！洛奇亞ex與年末年始活動情報公開",
+      "url": "https://news.qoo-app.com/post/450953/pokemon-tcg-pocket-silver-sea-legend",
+      "source": "QooApp News",
+      "lang": "zh",
+      "published": "2026-12-02T13:34:00Z",
+      "gameIds": [
+        "pokemon-tcg-pocket"
+      ],
+      "kind": ""
     },
     {
       "id": "ada25a8ab003d8d8",
@@ -1638,50 +1686,6 @@
       "published": "2026-11-16T08:27:20Z",
       "gameIds": [
         "epic-seven"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "5a9f4ee88dfaa3b8",
-      "title": "Blue Archive tier list - The definitive ranking of every student in class",
-      "url": "https://www.pocketgamer.com/blue-archive/tier-list/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-16T06:00:00Z",
-      "gameIds": [
-        "blue-archive"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "f4a9074157ab9fdc",
-      "title": "그라비티, 라그나로크 기반 캐주얼 'RO Lite - Match' 정식 출시",
-      "url": "https://www.inven.co.kr/webzine/news/?news=323409",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-11-16T05:54:32Z",
-      "gameIds": [],
-      "kind": "release-date"
-    },
-    {
-      "id": "776f8fbac6f93f8e",
-      "title": "カジュアルなスマホ向け麻雀ゲーム「雀皇麻雀2」，特典がもらえる事前登録受付開始",
-      "url": "https://www.4gamer.net/games/058/G105838/20261114003/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-14T03:38:53Z",
-      "gameIds": [],
-      "kind": "pre-registration"
-    },
-    {
-      "id": "bf59bec9a5fc3cc0",
-      "title": "Interview: Goddess of Victory Nikke's dev team tell all about the hit shooter for its 4th anniversary",
-      "url": "https://www.pocketgamer.com/goddess-of-victory-nikke/4th-anniversary-dev-team-interview/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-13T17:04:00Z",
-      "gameIds": [
-        "goddess-of-victory-nikke"
       ],
       "kind": ""
     }
